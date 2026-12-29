@@ -69,7 +69,7 @@ jobs:
             gcc-multilib git gnupg gperf imagemagick lib32ncurses5-dev \
             lib32readline-dev lib32z1-dev libncurses5 libncurses5-dev libssl-dev \
             libxml2 libxml2-utils lzop pngcrush rsync schedtool squashfs-tools \
-            xsltproc zip unzip zlib1g-dev python-is-python3
+            xsltproc zip unzip zlib1g-dev python-is-python3 \
             xsltproc zip unzip zlib1g-dev python-is-python3 ccache
           sudo curl -fsSL https://storage.googleapis.com/git-repo-downloads/repo -o /usr/local/bin/repo
           sudo chmod a+rx /usr/local/bin/repo
