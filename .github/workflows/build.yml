@@ -87,7 +87,7 @@ jobs:
           cd "$HOME/pbrp"
           git clone --depth=1 -b "$DT_BRANCH" "$DT_URL" "$DEVICE_PATH"
 
-           - name: Clone common tree
+      - name: Clone common tree
         run: |
           cd "$HOME/pbrp"
           git clone --depth=1 -b fox_12.1 \
