@@ -14,11 +14,11 @@ on:
       device_tree_url:
         description: URL device tree
         required: true
-        default: https://github.com/transsion-mt6789-recovery/twrp-device_infinix_Infinix-X6882.git
+        default: https://github.com/WgyuuuA5/hihihi.git
       device_tree_branch:
         description: Branch device tree
         required: true
-        default: fox_12.1
+        default: main
       device_path:
         description: Path device tree (device/vendor/codename)
         required: true
