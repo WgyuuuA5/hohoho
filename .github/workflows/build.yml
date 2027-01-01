@@ -87,13 +87,6 @@ jobs:
         run: |
           cd "$HOME/pbrp"
           git clone --depth=1 -b "$DT_BRANCH" "$DT_URL" "$DEVICE_PATH"
-
-      - name: Clone common tree
-        run: |
-          cd "$HOME/pbrp"
-          git clone --depth=1 -b fox_12.1 \
-            https://github.com/transsion-mt6789-recovery/twrp-device_transsion_mt6789-common \
-            device/transsion/mt6789-common     
           
       - name: Build
         run: |
